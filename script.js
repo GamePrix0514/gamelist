@@ -432,6 +432,8 @@ const allGames = [
 
 { name: "MARVEL VS CAPCOM INFINITE", genre: ["Fighting","Superhero"], size: 59, img: "https://upload.wikimedia.org/wikipedia/en/6/62/MvCI_Cover.png" },
 
+{ name: "MARIO KART WORLD", genre: ["Racing","Adventure"], size: 23, img: "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" },
+
 { name: "MARVELS SPIDERMAN 2", genre: ["Action","Superhero"], size: 107.0, img: "https://i.ebayimg.com/images/g/7GsAAOSwGrdlFPbn/s-l1200.jpg" },
 
 { name: "MARVELS SPIDER MAN MILES MORALES", genre: ["Action","Superhero"], size: 56.9, img: "https://digital.datablitz.com.ph/cdn/shop/products/SpederMan_Miles-Morales.png?v=1669021597" },
@@ -735,6 +737,8 @@ const allGames = [
 { name: "TOTAL WAR ROME II EMPEROR EDITION", genre: ["Strategy","RTS"], size: 33.4, img: "https://i.ebayimg.com/images/g/KGEAAOSwFnJgT5-7/s-l1200.jpg" },
 
 { name: "TOTAL WAR ROME II RISE OF THE REPUBLIC", genre: ["Strategy","RTS"], size: 33.3, img: "https://www.mmoga.com/images/games/_ext/1102937/total-war-rome-2-rise-of-the-republic-dlc_large.png" },
+
+{ name: "TOTAL WAR ROME SHOGUN 2-COMPLETE EDITION", genre: ["Strategy","RTS"], size: 54, img: "https://cdn.loaded.com/500x706/media/catalog/product/s/h/shogun_2_ce.png" },
 
 { name: "TRANSFORMERS - WAR FOR CYBERTRON", genre: ["Action","TPS"], size: 8.27, img: "https://upload.wikimedia.org/wikipedia/en/6/63/War_for_Cybertron.jpg" },
 
