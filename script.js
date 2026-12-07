@@ -410,6 +410,8 @@ const allGames = [
 
 { name: "LEGO INDIANA JONES", genre: ["Adventure","Family"], size: 5.67, img: "https://upload.wikimedia.org/wikipedia/en/e/ed/Lego_Indiana_Jones_cover.jpg" },
 
+{ name: "LEGO MARVELS SUPER HEROES 2", genre: ["Adventure","Family"], size: 27, img: "https://upload.wikimedia.org/wikipedia/en/8/80/Lego_Marvel_Super_Heroes_2_cover.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" },
+
 { name: "LIES OF P", genre: ["Soulslike","RPG"], size: 40, img: "https://upload.wikimedia.org/wikipedia/en/d/de/Lies_of_p_cover_art.jpg" },
 
 { name: "LITTLE NIGHTMARES", genre: ["Horror","Puzzle"], size: 9.10, img: "https://upload.wikimedia.org/wikipedia/en/d/d8/Little_Nightmares_Box_Art.png" },
@@ -710,6 +712,8 @@ const allGames = [
 
 { name: "THE LEGEND OF ZELDA TEARS OF THE KINGDOM", genre: ["Adventure","Open World"], size: 17, img: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg" },
 
+{ name: "THE LEGEND OF ZELDA OCARINA OF TIME", genre: ["Adventure","Open World"], size: 27, img: "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" },
+
 { name: "THE LORD OF THE RINGS WAR IN THE NORTH", genre: ["Action","RPG"], size: 7.08, img: "https://upload.wikimedia.org/wikipedia/en/c/c2/LOTR_War_in_the_North.png" },
 
 { name: "THE SIMS 4", genre: ["Simulation","Life"], size: 67, img: "https://static.electronicfirst.com/products/thumbnail_1748502161_683806915ce7a.webp" },
@@ -747,6 +751,8 @@ const allGames = [
 { name: "ULTIMATE MARVEL VS. CAPCOM 3", genre: ["Fighting","Superhero"], size: 4, img: "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/UMvC3_Cover.jpg/250px-UMvC3_Cover.jpg" },
 
 { name: "UNCHARTED LEGACY OF THIEVES COLLECTION", genre: ["Action","Adventure"], size: 124, img: "https://owp.klarna.com/product/640x640/3007557856/Uncharted-Legacy-Of-Thieves-Collection-(PC).jpg?ph=true" },
+
+{ name: "UNCHARTED THE NATHAN DRAKE COLLECTION", genre: ["Action","Adventure"], size: 30, img: "https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" },
 
 { name: "UFC 4", genre: ["Sports","Fighting"], size: 31, img: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/12/mixcollage-08-dec-2024-11-40-pm-5820.jpg?q=50&fit=crop&w=480&h=600&dpr=1.5" },
 
