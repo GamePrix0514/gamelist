@@ -752,7 +752,7 @@ const allGames = [
 
 { name: "UNCHARTED LEGACY OF THIEVES COLLECTION", genre: ["Action","Adventure"], size: 124, img: "https://owp.klarna.com/product/640x640/3007557856/Uncharted-Legacy-Of-Thieves-Collection-(PC).jpg?ph=true" },
 
-{ name: "UNCHARTED THE NATHAN DRAKE COLLECTION", genre: ["Action","Adventure"], size: 30, img: "https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" },
+{ name: "UNCHARTED THE NATHAN DRAKE COLLECTION", genre: ["Action","Adventure"], size: 59, img: "https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" },
 
 { name: "UFC 4", genre: ["Sports","Fighting"], size: 31, img: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/12/mixcollage-08-dec-2024-11-40-pm-5820.jpg?q=50&fit=crop&w=480&h=600&dpr=1.5" },
 
