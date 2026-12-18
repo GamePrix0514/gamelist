@@ -332,7 +332,9 @@ const allGames = [
 
 { name: "GHOST OF TSUSHIMA DIRECTOR'S CUT", genre: ["Action", "Adventure"], size: 53.6, img: "https://cdn1.epicgames.com/offer/6e6aa039c73347b885803de65ac5d3db/EGS_GhostofTsushima_SuckerPunchProductions_S2_1200x1600-e23e02c1d70be7b528dba50860f87d39" },
 
-{ name: "GOD OF WAR 4", genre: ["Action", "Adventure"], size: 61.8, img: "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg" },
+{ name: "GOD OF WAR 3 REMASTERED", genre: ["Action", "Adventure"], size: 31, img: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3koh.jpg" },
+
+{ name: "GOD OF WAR 4", genre: ["Action", "Adventure"], size: 31, img: "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg" },
 
 { name: "GOD OF WAR RAGNAROK", genre: ["Action", "Adventure"], size: 175.0, img: "https://upload.wikimedia.org/wikipedia/en/e/ee/God_of_War_Ragnar%C3%B6k_cover.jpg" },
 
